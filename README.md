@@ -1,7 +1,7 @@
 # Nutrient-limited-polyploid-establishment-
 Code and data for the article titled "Mortality, not nutrient uptake, constrains polyploid establishment"
 
-The zip file includes a R-project file "Nutrient use" and a folder structure for it to work.
+This repository includes a R-project file "Nutrient use" and a folder structure for it to work.
 The R project contains 3 scripts that analyze a number of raw data files
 
 * quota_analysis.py: script that estimates Droop growth parameters from the following data files
